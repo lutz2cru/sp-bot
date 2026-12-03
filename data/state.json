@@ -41,7 +41,7 @@
           "since": "2026-04-02 18:16:30"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Montbéliard"
     },
@@ -54,7 +54,7 @@
         "E10": {
           "available": false,
           "price": null,
-          "since": "2026-11-30 19:08:41"
+          "since": "2026-12-03 06:03:54"
         },
         "E85": {
           "available": false,
@@ -67,9 +67,9 @@
           "since": "2017-09-02 07:53:49"
         },
         "Gazole": {
-          "available": false,
-          "price": null,
-          "since": "2026-11-30 19:08:41"
+          "available": true,
+          "price": 2.115,
+          "since": "2026-12-03 06:04:36"
         },
         "SP95": {
           "available": false,
@@ -77,12 +77,12 @@
           "since": "2017-09-02 07:53:49"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-11-25 18:54:11"
+          "available": true,
+          "price": 1.99,
+          "since": "2026-12-03 06:04:37"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Montbéliard"
     },
@@ -95,7 +95,7 @@
         "E10": {
           "available": true,
           "price": 1.99,
-          "since": "2026-12-02 00:01:00"
+          "since": "2026-12-03 08:41:27"
         },
         "E85": {
           "available": false,
@@ -108,9 +108,9 @@
           "since": "2022-08-12 08:14:09"
         },
         "Gazole": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-01 15:36:33"
+          "available": true,
+          "price": 2.107,
+          "since": "2026-12-03 08:41:27"
         },
         "SP95": {
           "available": false,
@@ -118,12 +118,12 @@
           "since": "2022-08-12 08:14:09"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-01 11:00:03"
+          "available": true,
+          "price": 1.99,
+          "since": "2026-12-03 08:41:27"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Montbéliard"
     },
@@ -150,21 +150,21 @@
         },
         "Gazole": {
           "available": true,
-          "price": 2.23,
-          "since": "2026-11-25 16:03:00"
+          "price": 2.118,
+          "since": "2026-12-03 10:16:09"
         },
         "SP95": {
-          "available": false,
-          "price": null,
-          "since": "2026-11-30 08:52:15"
+          "available": true,
+          "price": 1.99,
+          "since": "2026-12-03 10:16:09"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-01 14:12:15"
+          "available": true,
+          "price": 1.99,
+          "since": "2026-12-03 10:16:09"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Montbéliard"
     },
@@ -175,9 +175,9 @@
       "distance_km": 1.1,
       "fuels": {
         "E10": {
-          "available": false,
-          "price": null,
-          "since": "2026-11-27 17:42:12"
+          "available": true,
+          "price": 1.88,
+          "since": "2026-12-03 07:36:47"
         },
         "E85": {
           "available": false,
@@ -192,7 +192,7 @@
         "Gazole": {
           "available": true,
           "price": 1.98,
-          "since": "2026-12-02 07:16:49"
+          "since": "2026-12-03 07:36:47"
         },
         "SP95": {
           "available": false,
@@ -202,10 +202,10 @@
         "SP98": {
           "available": true,
           "price": 1.99,
-          "since": "2026-12-02 07:16:49"
+          "since": "2026-12-03 07:36:47"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Vesoul"
     },
@@ -216,14 +216,14 @@
       "distance_km": 1.1,
       "fuels": {
         "E10": {
-          "available": false,
-          "price": null,
-          "since": "2026-11-30 07:25:03"
+          "available": true,
+          "price": 1.88,
+          "since": "2026-12-03 08:07:14"
         },
         "E85": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-01 13:32:37"
+          "available": true,
+          "price": 0.939,
+          "since": "2026-12-03 08:07:14"
         },
         "GPLc": {
           "available": false,
@@ -233,7 +233,7 @@
         "Gazole": {
           "available": true,
           "price": 1.98,
-          "since": "2026-12-02 07:16:28"
+          "since": "2026-12-03 08:07:14"
         },
         "SP95": {
           "available": false,
@@ -243,10 +243,10 @@
         "SP98": {
           "available": true,
           "price": 1.99,
-          "since": "2026-12-02 07:16:29"
+          "since": "2026-12-03 08:07:14"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Vesoul"
     },
@@ -258,8 +258,8 @@
       "fuels": {
         "E10": {
           "available": true,
-          "price": 1.882,
-          "since": "2026-12-02 09:06:38"
+          "price": 1.88,
+          "since": "2026-12-03 08:59:45"
         },
         "E85": {
           "available": false,
@@ -272,9 +272,9 @@
           "since": "2026-10-02 09:26:10"
         },
         "Gazole": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-01 14:16:44"
+          "available": true,
+          "price": 1.98,
+          "since": "2026-12-03 09:16:26"
         },
         "SP95": {
           "available": false,
@@ -284,10 +284,10 @@
         "SP98": {
           "available": true,
           "price": 1.99,
-          "since": "2026-12-02 09:06:38"
+          "since": "2026-12-03 08:59:45"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Lure (Axe N19)"
     },
@@ -314,8 +314,8 @@
         },
         "Gazole": {
           "available": true,
-          "price": 2.16,
-          "since": "2026-11-30 09:39:05"
+          "price": 2.11,
+          "since": "2026-12-02 10:34:17"
         },
         "SP95": {
           "available": false,
@@ -325,10 +325,10 @@
         "SP98": {
           "available": true,
           "price": 1.99,
-          "since": "2026-11-30 09:39:05"
+          "since": "2026-12-02 10:34:17"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Belfort"
     },
@@ -346,17 +346,17 @@
         "E85": {
           "available": true,
           "price": 0.952,
-          "since": "2026-12-02 00:01:00"
+          "since": "2026-12-03 00:01:00"
         },
         "GPLc": {
           "available": true,
           "price": 1.079,
-          "since": "2026-12-02 00:01:00"
+          "since": "2026-12-03 00:01:00"
         },
         "Gazole": {
           "available": true,
-          "price": 2.099,
-          "since": "2026-12-02 00:01:00"
+          "price": 2.097,
+          "since": "2026-12-03 00:01:00"
         },
         "SP95": {
           "available": false,
@@ -369,7 +369,7 @@
           "since": "2026-11-28 12:37:42"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Belfort"
     },
@@ -387,7 +387,7 @@
         "E85": {
           "available": true,
           "price": 0.953,
-          "since": "2026-12-02 00:01:00"
+          "since": "2026-12-03 00:01:00"
         },
         "GPLc": {
           "available": false,
@@ -410,7 +410,7 @@
           "since": "2026-12-01 14:03:18"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Belfort"
     },
@@ -438,7 +438,7 @@
         "Gazole": {
           "available": true,
           "price": 1.988,
-          "since": "2026-12-02 07:40:50"
+          "since": "2026-12-03 08:15:00"
         },
         "SP95": {
           "available": false,
@@ -446,12 +446,12 @@
           "since": "2026-05-28 16:53:23"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-01 10:07:50"
+          "available": true,
+          "price": 1.99,
+          "since": "2026-12-03 09:03:46"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Belfort"
     },
@@ -492,7 +492,7 @@
           "since": "2026-12-01 16:40:46"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Belfort"
     },
@@ -518,9 +518,9 @@
           "since": "2026-08-27 08:54:33"
         },
         "Gazole": {
-          "available": false,
-          "price": null,
-          "since": "2026-11-28 12:05:14"
+          "available": true,
+          "price": 2.006,
+          "since": "2026-12-02 12:22:24"
         },
         "SP95": {
           "available": false,
@@ -533,7 +533,7 @@
           "since": "2026-11-27 06:38:46"
         }
       },
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "pending": {},
       "zone": "Belfort"
     }
