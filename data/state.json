@@ -77,9 +77,9 @@
           "since": "2017-09-02 07:53:49"
         },
         "SP98": {
-          "available": true,
-          "price": 1.99,
-          "since": "2026-12-06 06:45:35"
+          "available": false,
+          "price": null,
+          "since": "2026-12-07 19:20:17"
         }
       },
       "last_seen": "2026-12-07",
@@ -118,9 +118,9 @@
           "since": "2022-08-12 08:14:09"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-05 12:59:32"
+          "available": true,
+          "price": 1.99,
+          "since": "2026-12-07 14:13:09"
         }
       },
       "last_seen": "2026-12-07",
@@ -241,9 +241,9 @@
           "since": "2023-06-29 18:58:23"
         },
         "SP98": {
-          "available": true,
-          "price": 1.99,
-          "since": "2026-12-06 15:53:19"
+          "available": false,
+          "price": null,
+          "since": "2026-12-07 16:56:37"
         }
       },
       "last_seen": "2026-12-07",
@@ -272,9 +272,9 @@
           "since": "2026-10-02 09:26:10"
         },
         "Gazole": {
-          "available": true,
-          "price": 1.981,
-          "since": "2026-12-07 08:26:31"
+          "available": false,
+          "price": null,
+          "since": "2026-12-07 17:33:11"
         },
         "SP95": {
           "available": false,
@@ -314,8 +314,8 @@
         },
         "Gazole": {
           "available": true,
-          "price": 2.11,
-          "since": "2026-12-03 16:05:31"
+          "price": 2.08,
+          "since": "2026-12-07 09:01:09"
         },
         "SP95": {
           "available": false,
@@ -448,7 +448,7 @@
         "SP98": {
           "available": false,
           "price": null,
-          "since": "2026-12-06 16:07:46"
+          "since": "2026-12-07 18:44:22"
         }
       },
       "last_seen": "2026-12-07",
