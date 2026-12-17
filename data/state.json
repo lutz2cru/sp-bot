@@ -41,7 +41,7 @@
           "since": "2026-04-02 18:16:30"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Montbéliard"
     },
@@ -82,7 +82,7 @@
           "since": "2026-12-17 06:02:38"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Montbéliard"
     },
@@ -94,8 +94,8 @@
       "fuels": {
         "E10": {
           "available": true,
-          "price": 1.977,
-          "since": "2026-12-17 00:01:00"
+          "price": 1.955,
+          "since": "2026-12-18 00:01:00"
         },
         "E85": {
           "available": false,
@@ -109,8 +109,8 @@
         },
         "Gazole": {
           "available": true,
-          "price": 2.006,
-          "since": "2026-12-17 13:09:36"
+          "price": 1.99,
+          "since": "2026-12-18 00:01:00"
         },
         "SP95": {
           "available": false,
@@ -120,10 +120,10 @@
         "SP98": {
           "available": true,
           "price": 1.99,
-          "since": "2026-12-17 00:01:00"
+          "since": "2026-12-18 00:01:00"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Montbéliard"
     },
@@ -164,7 +164,7 @@
           "since": "2026-12-16 15:09:10"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Montbéliard"
     },
@@ -205,7 +205,7 @@
           "since": "2026-12-17 07:52:44"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Vesoul"
     },
@@ -246,7 +246,7 @@
           "since": "2026-12-15 15:41:57"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Vesoul"
     },
@@ -287,7 +287,7 @@
           "since": "2026-12-16 08:14:25"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Lure (Axe N19)"
     },
@@ -328,7 +328,7 @@
           "since": "2026-12-17 14:49:25"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Belfort"
     },
@@ -340,13 +340,13 @@
       "fuels": {
         "E10": {
           "available": true,
-          "price": 1.981,
-          "since": "2026-12-17 00:01:00"
+          "price": 1.965,
+          "since": "2026-12-18 00:01:00"
         },
         "E85": {
           "available": true,
           "price": 0.952,
-          "since": "2026-12-17 00:01:00"
+          "since": "2026-12-18 00:01:00"
         },
         "GPLc": {
           "available": false,
@@ -369,7 +369,7 @@
           "since": "2026-12-17 18:39:39"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Belfort"
     },
@@ -381,13 +381,13 @@
       "fuels": {
         "E10": {
           "available": true,
-          "price": 1.892,
-          "since": "2026-12-17 13:47:52"
+          "price": 1.868,
+          "since": "2026-12-18 00:01:00"
         },
         "E85": {
           "available": true,
           "price": 0.953,
-          "since": "2026-12-17 13:47:52"
+          "since": "2026-12-18 00:01:00"
         },
         "GPLc": {
           "available": false,
@@ -396,8 +396,8 @@
         },
         "Gazole": {
           "available": true,
-          "price": 1.945,
-          "since": "2026-12-17 13:47:52"
+          "price": 1.885,
+          "since": "2026-12-18 00:01:00"
         },
         "SP95": {
           "available": false,
@@ -406,11 +406,11 @@
         },
         "SP98": {
           "available": true,
-          "price": 1.99,
-          "since": "2026-12-17 13:47:52"
+          "price": 1.988,
+          "since": "2026-12-18 00:01:00"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Belfort"
     },
@@ -451,7 +451,7 @@
           "since": "2026-12-17 18:44:51"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Belfort"
     },
@@ -492,7 +492,7 @@
           "since": "2026-12-14 07:20:42"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Belfort"
     },
@@ -533,7 +533,7 @@
           "since": "2026-12-15 07:10:14"
         }
       },
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "pending": {},
       "zone": "Belfort"
     }
