@@ -349,9 +349,9 @@
           "since": "2026-12-19 00:01:00"
         },
         "GPLc": {
-          "available": true,
-          "price": 1.079,
-          "since": "2026-12-19 00:01:00"
+          "available": false,
+          "price": null,
+          "since": "2026-12-19 13:20:42"
         },
         "Gazole": {
           "available": true,
