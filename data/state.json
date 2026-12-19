@@ -118,9 +118,9 @@
           "since": "2022-08-12 08:14:09"
         },
         "SP98": {
-          "available": true,
-          "price": 1.99,
-          "since": "2026-12-19 00:01:00"
+          "available": false,
+          "price": null,
+          "since": "2026-12-19 15:48:45"
         }
       },
       "last_seen": "2026-12-19",
@@ -380,9 +380,9 @@
       "distance_km": 1.5,
       "fuels": {
         "E10": {
-          "available": true,
-          "price": 1.858,
-          "since": "2026-12-19 00:01:00"
+          "available": false,
+          "price": null,
+          "since": "2026-12-19 18:12:39"
         },
         "E85": {
           "available": true,
@@ -395,9 +395,9 @@
           "since": "2018-10-09 10:03:39"
         },
         "Gazole": {
-          "available": true,
-          "price": 1.875,
-          "since": "2026-12-19 00:01:00"
+          "available": false,
+          "price": null,
+          "since": "2026-12-19 18:12:39"
         },
         "SP95": {
           "available": false,
@@ -504,8 +504,8 @@
       "fuels": {
         "E10": {
           "available": true,
-          "price": 1.892,
-          "since": "2026-12-18 08:06:42"
+          "price": 1.868,
+          "since": "2026-12-19 17:14:45"
         },
         "E85": {
           "available": false,
@@ -519,8 +519,8 @@
         },
         "Gazole": {
           "available": true,
-          "price": 1.84,
-          "since": "2026-12-18 08:06:42"
+          "price": 1.816,
+          "since": "2026-12-19 17:14:45"
         },
         "SP95": {
           "available": false,
@@ -529,8 +529,8 @@
         },
         "SP98": {
           "available": true,
-          "price": 1.99,
-          "since": "2026-12-18 08:06:43"
+          "price": 1.978,
+          "since": "2026-12-19 17:14:46"
         }
       },
       "last_seen": "2026-12-19",
