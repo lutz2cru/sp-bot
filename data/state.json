@@ -421,9 +421,9 @@
       "distance_km": 2.0,
       "fuels": {
         "E10": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-19 18:34:27"
+          "available": true,
+          "price": 1.858,
+          "since": "2026-12-20 07:48:50"
         },
         "E85": {
           "available": false,
@@ -436,9 +436,9 @@
           "since": "2024-05-02 11:35:26"
         },
         "Gazole": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-19 18:34:27"
+          "available": true,
+          "price": 1.875,
+          "since": "2026-12-20 07:48:50"
         },
         "SP95": {
           "available": false,
@@ -446,9 +446,9 @@
           "since": "2026-05-28 16:53:23"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-19 18:34:27"
+          "available": true,
+          "price": 1.978,
+          "since": "2026-12-20 07:48:50"
         }
       },
       "last_seen": "2026-12-20",
