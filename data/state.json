@@ -364,9 +364,9 @@
           "since": "2026-09-04 11:36:51"
         },
         "SP98": {
-          "available": true,
-          "price": 1.99,
-          "since": "2026-12-20 00:01:00"
+          "available": false,
+          "price": null,
+          "since": "2026-12-20 12:07:48"
         }
       },
       "last_seen": "2026-12-20",
@@ -405,9 +405,9 @@
           "since": "2018-10-09 10:03:38"
         },
         "SP98": {
-          "available": true,
-          "price": 1.978,
-          "since": "2026-12-20 00:01:00"
+          "available": false,
+          "price": null,
+          "since": "2026-12-20 10:58:42"
         }
       },
       "last_seen": "2026-12-20",
@@ -436,9 +436,9 @@
           "since": "2024-05-02 11:35:26"
         },
         "Gazole": {
-          "available": true,
-          "price": 1.875,
-          "since": "2026-12-20 07:48:50"
+          "available": false,
+          "price": null,
+          "since": "2026-12-20 13:33:26"
         },
         "SP95": {
           "available": false,
