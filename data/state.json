@@ -52,9 +52,9 @@
       "distance_km": 3.4,
       "fuels": {
         "E10": {
-          "available": true,
-          "price": 1.957,
-          "since": "2026-12-19 06:36:07"
+          "available": false,
+          "price": null,
+          "since": "2026-12-23 19:27:51"
         },
         "E85": {
           "available": false,
@@ -77,9 +77,9 @@
           "since": "2017-09-02 07:53:49"
         },
         "SP98": {
-          "available": true,
-          "price": 1.99,
-          "since": "2026-12-19 06:36:07"
+          "available": false,
+          "price": null,
+          "since": "2026-12-23 19:27:51"
         }
       },
       "last_seen": "2026-12-23",
@@ -149,9 +149,9 @@
           "since": "2023-10-11 10:13:25"
         },
         "Gazole": {
-          "available": true,
-          "price": 2.0,
-          "since": "2026-12-16 15:09:09"
+          "available": false,
+          "price": null,
+          "since": "2026-12-23 17:32:11"
         },
         "SP95": {
           "available": true,
@@ -421,9 +421,9 @@
       "distance_km": 2.0,
       "fuels": {
         "E10": {
-          "available": true,
-          "price": 1.857,
-          "since": "2026-12-23 15:44:19"
+          "available": false,
+          "price": null,
+          "since": "2026-12-23 18:50:56"
         },
         "E85": {
           "available": false,
@@ -436,9 +436,9 @@
           "since": "2024-05-02 11:35:26"
         },
         "Gazole": {
-          "available": true,
-          "price": 1.868,
-          "since": "2026-12-23 15:44:18"
+          "available": false,
+          "price": null,
+          "since": "2026-12-23 18:32:42"
         },
         "SP95": {
           "available": false,
@@ -446,9 +446,9 @@
           "since": "2026-05-28 16:53:23"
         },
         "SP98": {
-          "available": true,
-          "price": 1.977,
-          "since": "2026-12-23 15:44:19"
+          "available": false,
+          "price": null,
+          "since": "2026-12-23 18:50:56"
         }
       },
       "last_seen": "2026-12-23",
