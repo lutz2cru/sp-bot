@@ -2,91 +2,7 @@
   "consecutive_failures": 0,
   "initialized": true,
   "outage_notified": false,
-  "outbox": [
-    {
-      "attempts": 1,
-      "created": "2026-12-23T07:37:49",
-      "event": {
-        "address": "56, AVENUE DU GENERAL LECLERC",
-        "all_available": [
-          "SP98"
-        ],
-        "alternatives": [],
-        "automate_24_24": false,
-        "brand": "Total Access",
-        "city": "Belfort",
-        "distance_km": 2.0,
-        "event_type": "RESTOCK",
-        "fuels_affected": [
-          "SP98"
-        ],
-        "fuels_restocked": [
-          {
-            "fuel": "SP98",
-            "maj": "2026-12-23 07:45:16",
-            "price": 1.977,
-            "relative_time": "il y a 52 min"
-          }
-        ],
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.636,6.838",
-        "hours": {
-          "1": [
-            [
-              "08.00",
-              "19.00"
-            ]
-          ],
-          "2": [
-            [
-              "08.00",
-              "19.00"
-            ]
-          ],
-          "3": [
-            [
-              "08.00",
-              "19.00"
-            ]
-          ],
-          "4": [
-            [
-              "08.00",
-              "19.00"
-            ]
-          ],
-          "5": [
-            [
-              "08.00",
-              "19.00"
-            ]
-          ],
-          "6": [
-            [
-              "08.00",
-              "19.00"
-            ]
-          ],
-          "7": [
-            [
-              "08.00",
-              "18.00"
-            ]
-          ]
-        },
-        "latitude": 47.636,
-        "longitude": 6.838,
-        "postal_code": "90000",
-        "station_id": 90000015,
-        "status": "RUPTURE_PARTIELLE",
-        "status_badge": "🟠 RUPTURE PARTIELLE",
-        "verification": "2 sources officielles concordantes",
-        "waze_url": "https://waze.com/ul?ll=47.636,6.838&navigate=yes",
-        "zone_name": "Belfort"
-      },
-      "id": "90000015:RESTOCK:SP98:2026-12-23T07:37:49",
-      "kind": "event"
-    }
-  ],
+  "outbox": [],
   "stations": {
     "25200007": {
       "address": "16 AVENUE HELVETIE",
@@ -435,7 +351,7 @@
         "GPLc": {
           "available": false,
           "price": null,
-          "since": "2026-12-22 12:57:23"
+          "since": "2026-12-23 11:32:52"
         },
         "Gazole": {
           "available": true,
@@ -505,9 +421,9 @@
       "distance_km": 2.0,
       "fuels": {
         "E10": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-22 14:23:53"
+          "available": true,
+          "price": 1.857,
+          "since": "2026-12-23 15:44:19"
         },
         "E85": {
           "available": false,
@@ -520,9 +436,9 @@
           "since": "2024-05-02 11:35:26"
         },
         "Gazole": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-22 17:37:52"
+          "available": true,
+          "price": 1.868,
+          "since": "2026-12-23 15:44:18"
         },
         "SP95": {
           "available": false,
@@ -532,7 +448,7 @@
         "SP98": {
           "available": true,
           "price": 1.977,
-          "since": "2026-12-23 07:45:16"
+          "since": "2026-12-23 15:44:19"
         }
       },
       "last_seen": "2026-12-23",
@@ -588,8 +504,8 @@
       "fuels": {
         "E10": {
           "available": true,
-          "price": 1.877,
-          "since": "2026-12-22 09:42:46"
+          "price": 1.87,
+          "since": "2026-12-23 12:08:29"
         },
         "E85": {
           "available": false,
@@ -602,9 +518,9 @@
           "since": "2026-08-27 08:54:33"
         },
         "Gazole": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-22 09:42:56"
+          "available": true,
+          "price": 1.844,
+          "since": "2026-12-23 12:08:29"
         },
         "SP95": {
           "available": false,
@@ -613,8 +529,8 @@
         },
         "SP98": {
           "available": true,
-          "price": 1.987,
-          "since": "2026-12-22 09:42:47"
+          "price": 1.98,
+          "since": "2026-12-23 12:08:30"
         }
       },
       "last_seen": "2026-12-23",
