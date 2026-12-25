@@ -504,8 +504,8 @@
       "fuels": {
         "E10": {
           "available": true,
-          "price": 1.87,
-          "since": "2026-12-23 12:08:29"
+          "price": 1.873,
+          "since": "2026-12-25 12:53:23"
         },
         "E85": {
           "available": false,
@@ -519,8 +519,8 @@
         },
         "Gazole": {
           "available": true,
-          "price": 1.844,
-          "since": "2026-12-23 12:08:29"
+          "price": 1.888,
+          "since": "2026-12-25 12:53:22"
         },
         "SP95": {
           "available": false,
@@ -529,8 +529,8 @@
         },
         "SP98": {
           "available": true,
-          "price": 1.98,
-          "since": "2026-12-23 12:08:30"
+          "price": 1.983,
+          "since": "2026-12-25 12:53:23"
         }
       },
       "last_seen": "2026-12-25",
