@@ -380,9 +380,9 @@
       "distance_km": 1.5,
       "fuels": {
         "E10": {
-          "available": true,
-          "price": 1.843,
-          "since": "2026-12-27 00:01:00"
+          "available": false,
+          "price": null,
+          "since": "2026-12-27 14:00:04"
         },
         "E85": {
           "available": true,
@@ -423,7 +423,7 @@
         "E10": {
           "available": false,
           "price": null,
-          "since": "2026-12-26 18:41:45"
+          "since": "2026-12-27 16:11:30"
         },
         "E85": {
           "available": false,
@@ -446,26 +446,13 @@
           "since": "2026-05-28 16:53:23"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-26 18:41:45"
+          "available": true,
+          "price": 1.963,
+          "since": "2026-12-27 08:58:31"
         }
       },
       "last_seen": "2026-12-27",
-      "pending": {
-        "E10": {
-          "available": true,
-          "first_seen": "2026-12-27T08:50:17",
-          "seen": 1,
-          "ts": "2026-12-27 08:58:31"
-        },
-        "SP98": {
-          "available": true,
-          "first_seen": "2026-12-27T08:50:17",
-          "seen": 1,
-          "ts": "2026-12-27 08:58:31"
-        }
-      },
+      "pending": {},
       "zone": "Belfort"
     },
     "90150001": {
