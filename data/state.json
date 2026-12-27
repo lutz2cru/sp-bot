@@ -452,7 +452,20 @@
         }
       },
       "last_seen": "2026-12-27",
-      "pending": {},
+      "pending": {
+        "E10": {
+          "available": true,
+          "first_seen": "2026-12-27T08:50:17",
+          "seen": 1,
+          "ts": "2026-12-27 08:58:31"
+        },
+        "SP98": {
+          "available": true,
+          "first_seen": "2026-12-27T08:50:17",
+          "seen": 1,
+          "ts": "2026-12-27 08:58:31"
+        }
+      },
       "zone": "Belfort"
     },
     "90150001": {
