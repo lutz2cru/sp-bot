@@ -18,7 +18,7 @@
         "E85": {
           "available": false,
           "price": null,
-          "since": "2026-04-05 19:23:22"
+          "since": "2026-12-28 19:01:49"
         },
         "GPLc": {
           "available": false,
@@ -28,7 +28,7 @@
         "Gazole": {
           "available": false,
           "price": null,
-          "since": "2026-04-02 18:16:30"
+          "since": "2026-12-28 19:01:49"
         },
         "SP95": {
           "available": false,
@@ -38,7 +38,7 @@
         "SP98": {
           "available": false,
           "price": null,
-          "since": "2026-04-02 18:16:30"
+          "since": "2026-12-28 19:01:49"
         }
       },
       "last_seen": "2026-12-28",
@@ -175,9 +175,9 @@
       "distance_km": 1.1,
       "fuels": {
         "E10": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-26 10:18:06"
+          "available": true,
+          "price": 1.844,
+          "since": "2026-12-28 14:18:45"
         },
         "E85": {
           "available": false,
@@ -192,7 +192,7 @@
         "Gazole": {
           "available": true,
           "price": 1.854,
-          "since": "2026-12-28 09:17:53"
+          "since": "2026-12-28 14:18:45"
         },
         "SP95": {
           "available": false,
@@ -200,9 +200,9 @@
           "since": "2023-06-29 18:57:36"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-28 09:17:42"
+          "available": true,
+          "price": 1.954,
+          "since": "2026-12-28 14:18:45"
         }
       },
       "last_seen": "2026-12-28",
@@ -272,9 +272,9 @@
           "since": "2026-10-02 09:26:10"
         },
         "Gazole": {
-          "available": true,
-          "price": 1.874,
-          "since": "2026-12-25 09:29:23"
+          "available": false,
+          "price": null,
+          "since": ""
         },
         "SP95": {
           "available": false,
@@ -364,9 +364,9 @@
           "since": "2026-09-04 11:36:51"
         },
         "SP98": {
-          "available": true,
-          "price": 1.99,
-          "since": "2026-12-28 00:01:00"
+          "available": false,
+          "price": null,
+          "since": "2026-12-28 12:18:46"
         }
       },
       "last_seen": "2026-12-28",
@@ -380,9 +380,9 @@
       "distance_km": 1.5,
       "fuels": {
         "E10": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-27 14:00:04"
+          "available": true,
+          "price": 1.843,
+          "since": "2026-12-28 19:53:44"
         },
         "E85": {
           "available": true,
@@ -395,9 +395,9 @@
           "since": "2018-10-09 10:03:39"
         },
         "Gazole": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-19 18:12:39"
+          "available": true,
+          "price": 1.886,
+          "since": "2026-12-28 19:53:43"
         },
         "SP95": {
           "available": false,
@@ -405,9 +405,9 @@
           "since": "2018-10-09 10:03:38"
         },
         "SP98": {
-          "available": false,
-          "price": null,
-          "since": "2026-12-26 16:46:20"
+          "available": true,
+          "price": 1.963,
+          "since": "2026-12-28 19:53:44"
         }
       },
       "last_seen": "2026-12-28",
@@ -423,7 +423,7 @@
         "E10": {
           "available": false,
           "price": null,
-          "since": "2026-12-27 16:11:30"
+          "since": "2026-12-28 18:42:47"
         },
         "E85": {
           "available": false,
@@ -438,7 +438,7 @@
         "Gazole": {
           "available": false,
           "price": null,
-          "since": "2026-12-26 13:20:36"
+          "since": "2026-12-28 18:40:47"
         },
         "SP95": {
           "available": false,
@@ -446,9 +446,9 @@
           "since": "2026-05-28 16:53:23"
         },
         "SP98": {
-          "available": true,
-          "price": 1.963,
-          "since": "2026-12-28 07:48:40"
+          "available": false,
+          "price": null,
+          "since": "2026-12-28 18:42:48"
         }
       },
       "last_seen": "2026-12-28",
